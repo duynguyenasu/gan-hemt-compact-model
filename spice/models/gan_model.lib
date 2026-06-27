@@ -1,0 +1,8 @@
+* GaN HEMT Simplified Behavioral Model Library
+* For educational use — synthetic parameters
+* Reference: Le Duc Duy Nguyen, ASU EE
+
+* Default model parameters (overridden per netlist)
+.param vth_default=-2.0
+.param k_default=0.05
+.param lam_default=0.02

@@ -1,0 +1,11 @@
+* GaN HEMT Switching Test - behavioral model
+*
+Vdd  drain_node  0  DC 10.0
+Rload  drain_node  d_fet  50.0
+Gfet  d_fet  0  VALUE { max(0, u(V(gate)-(-1.8))*(u((V(gate)-(-1.8))-V(d_fet))*(0.05000209013784106)*(2*(V(gate)-(-1.8))*V(d_fet)-V(d_fet)*V(d_fet))*(1+(0.019988265884172848)*V(d_fet))+u(V(d_fet)-(V(gate)-(-1.8)))*(0.05000209013784106)*(V(gate)-(-1.8))*(V(gate)-(-1.8))*(1+(0.019988265884172848)*V(d_fet)))) }
+Vgate  gate  0  PULSE(-3.0 3.0 0 1e-08 1e-08 5e-07 1e-06)
+*
+.tran 1e-09 3e-06
+.save V(gate) V(d_fet) V(drain_node)
+.option rawfmt=ascii
+.end
