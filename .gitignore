@@ -11,7 +11,6 @@ venv/
 spice/results/*.raw
 spice/results/*.out
 data/processed/*.csv
-figures/*.png
 !figures/.gitkeep
 !spice/results/.gitkeep
 .DS_Store
